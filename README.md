@@ -81,7 +81,7 @@ The other service holds no secret, so breaking into it doesn't let anyone make t
 - It doesn't send mail itself. It posts `{to, subject, text}` to `MAIL_URL`. Mail that fails is logged and not tried again.
 - There's no "sign in with Google", no passkeys and no roles.
 - It runs as one process with one SQLite file.
-- Nobody but me has reviewed it. For something that matters, use a service that has been looked at by many people.
+- It has had no independent security review. For something that matters, use a service that has been looked at by many people.
 
 ## Settings
 

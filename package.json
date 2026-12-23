@@ -1,0 +1,19 @@
+{
+  "name": "auth-service",
+  "version": "1.0.0",
+  "description": "Sign-in as a service: accounts, short-lived tokens, refresh tokens that notice theft, and two-factor codes",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/main.ts serve",
+    "rotate-keys": "node --disable-warning=ExperimentalWarning src/main.ts rotate-keys",
+    "check": "tsc",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "typescript": "^7.1.2"
+  }
+}
